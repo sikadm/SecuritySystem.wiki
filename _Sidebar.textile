@@ -4,4 +4,4 @@
 "Issues":https://github.com/sikadm/SecuritySystem/wiki/Issues
 "Intellectual Property":https://github.com/sikadm/SecuritySystem/wiki/Intellectual-Property
 "Conclusion":https://github.com/sikadm/SecuritySystem/wiki/Conclusion
-"References":https://github.coms/sikadm/SecuritySystem/wiki/References
+"References":https://github.com/sikadm/SecuritySystem/wiki/References
