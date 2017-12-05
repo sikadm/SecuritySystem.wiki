@@ -1,1 +1,0 @@
-![helllo](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=VGA.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fsikadm%2FSecuritySystem%2Fmaster%2FVGA.xml)
