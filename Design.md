@@ -3,4 +3,4 @@
 
 The Security System block is our top-level design.
 
-![block](SecuritySystem/Screen Shot 2017-12-06 at 1.08.02 AM.png)
+![block](https://github.com/sikadm/SecuritySystem/blob/master/Screen%20Shot%202017-12-06%20at%201.08.02%20AM.png)
