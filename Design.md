@@ -1,4 +1,5 @@
 
-# [Schematics and Block diagrams](https://docs.google.com/a/miamioh.edu/document/d/1fzzamH_IRn5kIAhQbCj_A91jjTZBrTGNSLkpy6X1j4k/edit?usp=sharing)
-
+# [Schematics and Block diagrams]
 The Security System block is our top-level design.
+![SS block](https://github.com/sikadm/SecuritySystem/blob/master/securitysystemblock.png)
+[https://github.com/sikadm/SecuritySystem/blob/master/securitysystemFSM.png](SSFSM)
