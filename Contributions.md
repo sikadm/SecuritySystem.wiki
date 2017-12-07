@@ -12,6 +12,6 @@ Created block diagrams and schematics for Security System, Passcode, and Seven S
 
 Focused on designing the VGA to display code. 
 
-Figured out GitHub and wrote some of the wiki.
+Figured out GitHub and wrote some of the wiki pages. Added block diagrams for the VGA components
 
-Most importantly, was there for moral support for my partner :)
+Most importantly, provided moral support for my awesome partner, Becca :)
