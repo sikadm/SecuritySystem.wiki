@@ -9,3 +9,7 @@ Created block diagrams and schematics for Security System, Passcode, and Seven S
 
 
 ## Danielle Sika
+
+Focused on designing the VGA to display code. 
+
+Figured out GitHub and wrote some of the wiki.
