@@ -1,14 +1,14 @@
 
 ## Security System
 The Security System block is our top-level design.
-![SS block](https://github.com/sikadm/SecuritySystem/blob/master/securitysystemblock.png)
+![SSBlock](https://github.com/sikadm/SecuritySystem/blob/master/securitysystemblock1.png)
 
 ![SSFSM](https://github.com/sikadm/SecuritySystem/blob/master/securitysystemFSM.png)
 
 ## Passcode
-![passcodeblock](https://github.com/sikadm/SecuritySystem/blob/master/passcodeblock.png)
+![PasscodeBlock](https://github.com/sikadm/SecuritySystem/blob/master/passcodeblock1.png)
 
-![passcodeFSM](https://github.com/sikadm/SecuritySystem/blob/master/passcodefsm.png)
+![PasscodeFSM](https://github.com/sikadm/SecuritySystem/blob/master/passcodefsm1.png)
 
 ## Seven Segment Display
 ![7segblock](https://github.com/sikadm/SecuritySystem/blob/master/sevsegdisplayblock.png)
