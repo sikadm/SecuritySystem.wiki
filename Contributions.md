@@ -14,4 +14,4 @@ Focused on designing the VGA to display code.
 
 Figured out GitHub and wrote some of the wiki.
 
-Most importantly, was there for moral support :)
+Most importantly, was there for moral support for my partner :)
