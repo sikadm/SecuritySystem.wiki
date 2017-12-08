@@ -1,7 +1,7 @@
 
 ## Security System
 The Security System block is our top-level design.
-![SSBlock](https://github.com/sikadm/SecuritySystem/blob/master/securitysystemblock1.png)
+![SSBlock](https://github.com/sikadm/SecuritySystem/blob/master/sKqwP9rDmqktySMQwRr7Giw.png)
 
 ![SSFSM](https://github.com/sikadm/SecuritySystem/blob/master/securitysystemFSM.png)
 
