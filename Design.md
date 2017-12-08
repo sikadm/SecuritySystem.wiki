@@ -3,7 +3,7 @@
 The Security System block is our top-level design.
 ![SSBlock](https://github.com/sikadm/SecuritySystem/blob/master/sKqwP9rDmqktySMQwRr7Giw.png)
 
-![SSFSM](https://github.com/sikadm/SecuritySystem/blob/master/securitysystemFSM.png)
+![SSFSM](https://github.com/sikadm/SecuritySystem/blob/master/SecSysFSM1.png)
 
 ## Passcode
 ![PasscodeBlock](https://github.com/sikadm/SecuritySystem/blob/master/passcodeblock1.png)
