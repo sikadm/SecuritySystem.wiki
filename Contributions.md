@@ -18,6 +18,6 @@ Most importantly, provided moral support for my awesome partner, Becca :)
 
 ## Both
 
-Both of us helped debug and refine code as needed.
+Both of us helped debug and refine code as needed, Danielle did the debugging that got the VGA working with the rest of the code.
 
 We had previously designed our seven segment display together for the lab.
