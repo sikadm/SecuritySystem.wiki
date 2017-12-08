@@ -10,7 +10,7 @@ Created block diagrams and schematics for Security System, Passcode, and Seven S
 
 ## Danielle Sika
 
-Focused on designing the VGA to display code. 
+Focused on designing the VGA to display code then integrated it into the whole system.
 
 Figured out GitHub and wrote some of the wiki pages. Added block diagrams for the VGA components
 
